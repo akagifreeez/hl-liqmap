@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hl-liqmap"
+version = "0.1.0"
+description = "Liquidation heatmap & cascade simulator for Hyperliquid, from public data. Built on hl-read (read-only, no keys)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Koki Yonai", email = "akagifreeezworks@gmail.com" }]
+keywords = ["hyperliquid", "liquidation", "heatmap", "crypto", "perpetuals", "cascade", "defi"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "hl-read",
+    "matplotlib>=3.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/akagifreeez/hl-liqmap"
+Repository = "https://github.com/akagifreeez/hl-liqmap"
+Issues = "https://github.com/akagifreeez/hl-liqmap/issues"
+
+[project.scripts]
+liqmap = "liqmap.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["liqmap"]
