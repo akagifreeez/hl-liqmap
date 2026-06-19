@@ -81,4 +81,4 @@ Not affiliated with Hyperliquid. Public market data only. Nothing here is financ
 
 ## License
 
-MIT © Koki Yonai
+MIT © akagifreeez

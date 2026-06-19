@@ -9,7 +9,7 @@ description = "Liquidation heatmap & cascade simulator for Hyperliquid, from pub
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Koki Yonai", email = "akagifreeezworks@gmail.com" }]
+authors = [{ name = "akagifreeez", email = "akagifreeezworks@gmail.com" }]
 keywords = ["hyperliquid", "liquidation", "heatmap", "crypto", "perpetuals", "cascade", "defi"]
 classifiers = [
     "Development Status :: 4 - Beta",
