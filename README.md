@@ -12,9 +12,12 @@ Built on top of [`hl-read`](https://github.com/akagifreeez/hl-read), so it inher
 
 ## Install
 
+Neither package is on PyPI (yet) — install both from source:
+
 ```bash
-pip install hl-read       # dependency (until hl-liqmap is on PyPI, install from source)
-pip install hl-liqmap
+git clone https://github.com/akagifreeez/hl-read.git     # dependency
+git clone https://github.com/akagifreeez/hl-liqmap.git
+pip install ./hl-read ./hl-liqmap
 ```
 
 ## Quick start
